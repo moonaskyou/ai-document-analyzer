@@ -2,7 +2,7 @@
 
 > Multi-agent AI pipeline for comprehensive document analysis, powered by Xiaomi MiMo V2.5 API
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/askudot/ai-document-analyzer)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/moonaskyou/ai-document-analyzer)
 
 ## 🎯 What It Does
 
@@ -20,7 +20,7 @@ Upload any document (PDF, TXT, MD, DOCX) and get a comprehensive AI-powered anal
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/askudot/ai-document-analyzer
+git clone https://github.com/moonaskyou/ai-document-analyzer
 cd ai-document-analyzer
 npm install
 ```
